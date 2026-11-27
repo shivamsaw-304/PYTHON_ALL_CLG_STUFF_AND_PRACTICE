@@ -24,6 +24,7 @@ class Child:
 # super() key is  refer parent class in multiple inheritance
 
 
+#----------------------------- multiple inheritance
 
 class A:
 
@@ -37,5 +38,23 @@ class C(A):
 
 
 class D(B,C):
+
+    pass
+
+
+
+# ----------------------------------------muitilevel inhertance
+
+class A:
+
+    pass
+
+class B(A):
+    pass
+
+
+class C(B):
+
+
 
     pass
