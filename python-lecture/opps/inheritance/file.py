@@ -58,3 +58,17 @@ class C(B):
 
 
     pass
+
+# ---------------------------------------------------------------------------------Deligation,container
+
+# i think conatainer class it is 
+class main:
+
+    class subCklass:
+
+        class subClass2:
+
+            pass
+
+
+        
