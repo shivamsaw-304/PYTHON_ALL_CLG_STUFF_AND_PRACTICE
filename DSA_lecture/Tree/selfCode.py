@@ -70,6 +70,34 @@ class Tree:
                   arr.append(temp.left)
              if temp.right :
                   arr.append(temp.right)
+
+
+     # with showing level
+    def leveOrderTravelWithLevel(self):
+        rootNode = self.root
+
+        if rootNode is None:
+             print(f"tree is empty ")
+        arr = []
+        count = 0
+        level = 0 
+        arr.append(rootNode)
+
+        while(count < len(arr)):
+            nodeCount = len(arr)-count
+            print(f" \n level no {level}" ,end=" ")
+            for i in range(nodeCount):
+             temp = arr[count]
+             count += 1
+             print(temp.data , end=" ")
+             if temp.left:
+                  arr.append(temp.left)
+             if temp.right :
+                  arr.append(temp.right)
+            level += 1
+
+
+    
                 
 
          
@@ -87,6 +115,7 @@ for i in li:
 
 # tr.inOrderTravel(tr.root)
 tr.leveOrderTravel()
+tr.leveOrderTravelWithLevel()
 
 
         

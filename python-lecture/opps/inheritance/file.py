@@ -1,0 +1,41 @@
+# method resolution order(MRO)
+# call by class.mro()
+
+
+class Father:
+
+    def skill():
+        pass
+
+
+
+class Mother:
+
+    def skill():
+        pass
+
+
+class Child:
+    pass
+
+
+# strict MRO
+
+# super() key is  refer parent class in multiple inheritance
+
+
+
+class A:
+
+    pass
+
+class B(A):
+    pass
+
+class C(A):
+    pass
+
+
+class D(B,C):
+
+    pass
