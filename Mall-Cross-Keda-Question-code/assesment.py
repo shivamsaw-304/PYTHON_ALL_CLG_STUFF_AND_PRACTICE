@@ -333,26 +333,81 @@
 
 
 
-import threading
-import time
+# import threading
+# import time
 
-def task1():
-    print("Task 1 started")
-    time.sleep(3)
-    print("Task 1 completed")
+# def task1():
+#     print("Task 1 started")
+#     time.sleep(3)
+#     print("Task 1 completed")
 
-def task2():
-    print("Task 2 started")
-    time.sleep(2)
-    print("Task 2 completed")
+# def task2():
+#     print("Task 2 started")
+#     time.sleep(2)
+#     print("Task 2 completed")
 
-t1 = threading.Thread(target=task1)
-t2 = threading.Thread(target=task2)
+# t1 = threading.Thread(target=task1)
+# t2 = threading.Thread(target=task2)
 
-t1.start()
-t2.start()
+# t1.start()
+# t2.start()
 
-t1.join()
-t2.join()
+# t1.join()
+# t2.join()
 
-print("Main program completed")
+# print("Main program completed")
+
+
+import asyncio
+
+
+
+
+async def asyFun(fun):
+
+    async def inner():
+        print("inner")
+
+        await asyncio.sleep(5)
+        print(fun)
+
+    return await inner()
+
+
+
+async def main():
+
+    await asyncio.gather(asyFun("sd"), asyFun("eer"))
+
+
+asyncio.run(main())
+
+
+
+
+class bak :
+
+    def __init__(self):
+        pass
+
+    def delecator(self):
+        print("delecator")
+
+
+class acc :
+
+    def __init__(self):
+        self.bk = bak()
+
+
+    def callDelecatorr(self):
+        self.bk.delecator()
+
+
+
+
+# main code 
+
+ac = acc()
+
+ac.callDelecatorr()
