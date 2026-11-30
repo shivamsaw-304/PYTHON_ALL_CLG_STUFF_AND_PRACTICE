@@ -255,50 +255,69 @@
 # Use sleep() and join() to ensure both reports are completed.
 
 
-import random
-import datetime
-class BankAccount:
+# import random
+# import datetime
+# class BankAccount:
 
-    holderList = []
+#     holderList = []
 
  
 
-    def classDEf(cls):
-        pass
-    
-
-    def __init__(self,name,
-            accountNumber,
-            balance):
-        self.name = name
-        self.acccountNumber = accountNumber
-        self.__balance = balance
-        self.date  = datetime.date.today()
-
-    def __repr__(self):
-        return  f"{self.name} , {self.acccountNumber} , {self.__balance} , open date  {self.date} "
+#     def classDEf(cls):
+#         pass
 
 
+#     def __init__(self,name,
+#             accountNumber,
+#             balance):
+#         self.name = name
+#         self.acccountNumber = accountNumber
+#         self.__balance = balance
+#         self.date  = datetime.date.today()
+
+#     def __repr__(self):
+#         return  f"{self.name} , {self.acccountNumber} , {self.__balance} , open date  {self.date} "
+
+#     def getterBalance(self):
+#         return self.__balance
+
+#     def SetterBAlance(self,balance):
+#         self.__balance = balance
+
+
+# class SavingAccount(BankAccount) :
+
+#     def __init__(self, name, accountNumber, balance):
+#         super().__init__(name, accountNumber, balance)
+
+
+#     def calculateInrest(self):
+#         balance = 
+
+
+
+
+
+
+# # for i in range(10):
+# #     accountNumber = "2001"+ str(random.randint(1111,9999)) + ""
+
+# #     print(accountNumber)
+
+
+
+# b = BankAccount("aeedfe",322444444445,2342)
+# b.holderList()
 
 # for i in range(10):
-#     accountNumber = "2001"+ str(random.randint(1111,9999)) + ""
+#     name = input("enter account holder name : ")
+#     accountNumber = "3456"+ str(random.randint(1111,9999))
+#     balance = random.randint(11,100)
 
-#     print(accountNumber)
+#     BankAccount.holderList.append(BankAccount(name=name,accountNumber=accountNumber,balance=balance))
 
-
-
-b = BankAccount("aeedfe",322444444445,2342)
-b.holderList()
-
-for i in range(10):
-    name = input("enter account holder name : ")
-    accountNumber = "3456"+ str(random.randint(1111,9999))
-    balance = random.randint(11,100)
-
-    BankAccount.holderList.append(BankAccount(name=name,accountNumber=accountNumber,balance=balance))
-
-for i in BankAccount.holderList:
-    print(i)
+# for i in BankAccount.holderList:
+#     print(i)
 
 
 
@@ -314,3 +333,26 @@ for i in BankAccount.holderList:
 
 
 
+import threading
+import time
+
+def task1():
+    print("Task 1 started")
+    time.sleep(3)
+    print("Task 1 completed")
+
+def task2():
+    print("Task 2 started")
+    time.sleep(2)
+    print("Task 2 completed")
+
+t1 = threading.Thread(target=task1)
+t2 = threading.Thread(target=task2)
+
+t1.start()
+t2.start()
+
+t1.join()
+t2.join()
+
+print("Main program completed")
