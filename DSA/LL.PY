@@ -74,8 +74,6 @@ class Products:
         copyHead.quantity = quantity
         print("Udated quantiy : " , copyHead.quantity)
 
-    
-
 
 
 
